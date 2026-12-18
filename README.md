@@ -12,7 +12,7 @@ Data files for MBA 564A, Applying Data Analytics in Marketing (Gies College of B
 | total_spend | Dollars spent in the past year |
 | items | Items bought in the past year |
 | order_days | Days with at least one order in the past year |
-| days_since_last_order | Days from the last order to the end of the year |
+| days_since_last_order | Days from the last order to July 1, 2022 (1 means the last order was on June 30) |
 | spend_last_90_days | Dollars spent in the last 90 days of the year |
 | toy_items_past_year | Toy or baby items bought in the past year |
 | share_apparel ... share_toys_kids | Share of the year's spending in each product group (the rest went to other products) |
