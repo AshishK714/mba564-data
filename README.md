@@ -53,3 +53,13 @@ df = pd.read_csv("https://raw.githubusercontent.com/AshishK714/mba564-data/main/
 ```
 
 Source: Amazon Reviews 2023 (McAuley Lab, UC San Diego), Grocery and Gourmet Food category. Please cite: Hou, Y., Li, J., He, Z., Yan, A., Chen, X., and McAuley, J. (2024), "Bridging language and items for retrieval and recommendation," arXiv:2403.03952. The sample and the two score columns were built by the course team.
+
+## Notebooks
+
+Open a notebook in Google Colab with the links below; no sign-in is needed to view it. To keep your work, choose File > Save a copy in Drive. To use Jupyter instead, open the notebook file in the notebooks folder and download it (Download raw file). Each notebook reads its data from this page, so you do not need to download the data.
+
+| Week | Notebook | Open in Colab |
+|---|---|---|
+| 2 | notebooks/MBA564_Week2_Notebook.ipynb | https://colab.research.google.com/github/AshishK714/mba564-data/blob/main/notebooks/MBA564_Week2_Notebook.ipynb |
+| 3 | notebooks/MBA564_Week3_Notebook.ipynb | https://colab.research.google.com/github/AshishK714/mba564-data/blob/main/notebooks/MBA564_Week3_Notebook.ipynb |
+| 4 | notebooks/MBA564_Week4_Notebook.ipynb | https://colab.research.google.com/github/AshishK714/mba564-data/blob/main/notebooks/MBA564_Week4_Notebook.ipynb |
